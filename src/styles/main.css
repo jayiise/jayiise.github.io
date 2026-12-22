@@ -1,0 +1,92 @@
+@import url(colors.css);
+
+@font-face {
+  font-family: "Maple Mono";
+  src: url("../fonts/MapleMonoNL-NF-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Maple Mono";
+  src: url("../fonts/MapleMonoNL-NF-Bold.ttf") format("truetype");
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Maple Mono";
+  src: url("../fonts/MapleMonoNL-NF-Italic.ttf") format("truetype");
+  font-weight: normal;
+  font-style: italic;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: url("/images/wallpaper.png");
+  background-size: 100vw 100vh;
+  background-attachment: fixed;
+
+  background-color: var(--background);
+  color: var(--foreground);
+
+  font-family: "Maple Mono";
+
+  margin: 6vh 6vw;
+}
+
+main {
+  background-color: var(--background-transparent);
+
+  padding: 2rem;
+}
+
+main > :first-child {
+  margin-top: 0;
+}
+
+p {
+  margin: 0.5rem 0;
+}
+
+h1 {
+  font-size: 2rem;
+
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+
+h3 {
+  font-size: 1.25rem;
+
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+a {
+  border: solid 2px var(--link);
+
+  color: var(--link);
+
+  text-decoration: none;
+  font-weight: bold;
+
+  padding: 2px 5px;
+}
+
+a:hover {
+  background-color: var(--link);
+  color: var(--background);
+}
