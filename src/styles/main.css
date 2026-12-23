@@ -28,25 +28,14 @@
 
 body {
   background-image: url("/images/wallpaper.png");
-  background-size: 100vw 100vh;
+  background-size: auto 200vh;
+  background-position: center;
   background-attachment: fixed;
 
   background-color: var(--background);
   color: var(--foreground);
 
   font-family: "Maple Mono";
-
-  margin: 6vh 6vw;
-}
-
-main {
-  background-color: var(--background-transparent);
-
-  padding: 2rem;
-}
-
-main > :first-child {
-  margin-top: 0;
 }
 
 p {
@@ -76,17 +65,80 @@ h3 {
 }
 
 a {
-  border: solid 2px var(--link);
-
   color: var(--link);
 
   text-decoration: none;
   font-weight: bold;
 
-  padding: 2px 5px;
+  padding: 1px 4px;
+}
+
+summary {
+  cursor: pointer;
+}
+
+header {
+  height: 3.25rem;
+
+  background-color: var(--background-transparent);
+
+  padding: 0 1rem;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+}
+
+header * {
+  margin: 0;
+}
+
+header h1 {
+  font-size: 1.25rem;
+}
+
+main {
+  background-color: var(--background-transparent);
+
+  padding: 2rem;
+
+  margin: 6vh 6vw;
+}
+
+main > :first-child {
+  margin-top: 0;
 }
 
 a:hover {
   background-color: var(--link);
   color: var(--background);
+}
+
+.gradient-text-blue-purple {
+  width: fit-content;
+
+  background: linear-gradient(to right, var(--blue), var(--purple));
+
+  background-clip: text;
+  color: transparent;
+}
+
+.foreground1 {
+  color: var(--foreground1);
+}
+
+.color-yellow {
+  color: var(--yellow);
+}
+
+.entries {
+  position: absolute;
+
+  background-color: var(--background);
+
+  padding: 4px;
+
+  display: flex;
+  flex-direction: column;
 }

@@ -1,9 +1,12 @@
 /* Inspired color palette from folke's tokyonight color palette! Thank you big guy. :)*/
+/* Eyedropper app (from flatpak or something) is the GOAT. The cool color picker app. Well it's acceptable for me, pretty boring style-wise color picker, but gets the job done. */
 
 :root {
   --background: #15151C;
   --background-transparent: #15151CF0;
   --foreground: #c0caf5;
+  --foreground1: #abb4db;
+  --foreground2: #979fc1;
 
   --link: #4763F7;
 
